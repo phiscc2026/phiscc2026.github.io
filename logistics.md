@@ -9,54 +9,19 @@ feature_image: "assets/Winter.jpg"
 
 ## Venue
 
-The workshop will be held at <a href="https://kiaa.pku.edu.cn/" target="_blank" rel="noopener noreferrer">
+The workshop was held at <a href="https://kiaa.pku.edu.cn/" target="_blank" rel="noopener noreferrer">
   the Kavli Institute for Astronomy and Astrophysics (KIAA)</a>, which locates in the campus of Peking University, No. 5 Yiheyuan Road, Haidian District, Beijing 100871, China.
 The venue should be able to welcome about 100 attendees. 
 The PKU campus (<a href="https://english.pku.edu.cn/map.html" target="_blank" rel="noopener noreferrer">
   campus map link</a>) is famous for its rich historical heritage and beautiful scenery, especially during the autumn season.
 
-The map below gives the location of KIAA (open it in
+The location of KIAA can be found in
 <a href="https://maps.app.goo.gl/nGmR13f64tJ7CXkp9" target="_blank" rel="noopener noreferrer">
   Google Maps</a>/<a href="https://surl.amap.com/bwBRTJQ1oaZj" target="_blank" rel="noopener noreferrer">
-  Amap</a>).
+  Amap</a>.
 We remind foreign participants that the information in Google Maps may be outdated, and it is recommended to use Amap App when travelling in China, which has English labels and support.
 
-The optional conference dinner on Tuesday evening will be held at Building No. 17 of Dayuan Hotel (达园宾馆), close to the Yuanminyuan Park.
-
-<div id="amap" style="width:100%; height:600px;"></div>
-
-<script>
-window.initMap = function () {
-
-  const map = new AMap.Map('amap', {
-    zoom: 14,
-    center: [116.31115, 39.999266],  // KIAA
-  });
-
-  const marker = new AMap.Marker({
-  position: [116.31115, 39.999266],
-  title: "KIAA",
-  label: {
-    content: "KIAA",
-    direction: "top"
-  }
-});
-
-  const markerD = new AMap.Marker({
-  position: [116.300132, 40.000094],
-  title: "Dayuan",
-  label: {
-    content: "Dayuan",
-    direction: "top"
-  }
-  });
-
-  map.add(marker);
-  map.add(markerD);
-};
-</script>
-
-<p></p>
+The optional conference dinner on Tuesday evening was held at Building No. 17 of Dayuan Hotel (达园宾馆), close to the Yuanminyuan Park.
 
 ## Accommodation
 The closest hotels to the venue are

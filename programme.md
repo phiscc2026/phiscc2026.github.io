@@ -3,7 +3,9 @@ layout: page
 title: Programme
 feature_text: |
   # Programme
-  They may still be subject to change
+  Most of the slides are available at
+  <a href="https://drive.google.com/drive/folders/1ndcoJmGq997Qv1Z8U3RrBGtFHW7_FHtR?usp=sharing" target="_blank" rel="noopener noreferrer">
+  Google Drive</a>
 # feature_image: "assets/weiminLake.jpg"
 ---
 All talks in plenary sessions are 17-minute long plus 3 minutes for questions.
@@ -199,3 +201,32 @@ All talks in plenary sessions are 17-minute long plus 3 minutes for questions.
 | 16:00 | Lister Staveley-Smith | WALLABY update                                  |
 | 16:20 | Nathan Deg            | Data access demo                                |
 | 16:40 | *Discussion*          | Multi-wavelength data; Public data release; Q&A |
+
+## Posters
+
+The following posters are available as PDF at <a href="https://drive.google.com/drive/folders/1_fs1FRhxiJYDVpAPpaMIFGgKzICI5M4b?usp=sharing" target="_blank" rel="noopener noreferrer">
+  Google Drive</a>.
+
+| ID  | Name                            | Title                                                                                           |
+| --- | ------------------------------- | ----------------------------------------------------------------------------------------------- |
+| 4   | Peibin Chen                     | Toward Understanding the Evolutionary Role of Star-forming Lenticular Galaxies                  |
+| 6   | Marcin Glowacki                 | MockKATs: Mock MeerKAT HI samples from the Simba and COLIBRE simulations                        |
+| 7   | Chuan-Peng Zhang                | FAST All Sky HI survey - FASHI                                                                  |
+| 11  | Kyra Kummer                     | Linking HI Properties with Star Formation in XUV Disk Galaxies                                  |
+| 12  | Wenkai Hu                       | Pursuing Large-Scale Structure Measurement with MeerKLASS                                       |
+| 13  | Xiao Li                         | On the origin of quiescent HI-rich galaxies                                                     |
+| 14  | Minsu Kim                       | Azimuthal H I kinematics of Virgo dwarf galaxies                                                |
+| 16  | Helga Denes                     | The gas conversion bottleneck in HI-excess galaxies                                             |
+| 17  | Henco Arlow                     | HI STACKING OF LUMINOUS COMPACT BLUE GALAXIES AT INTERMEDIATE REDSHIFT                          |
+| 22  | Virginia Kilborn                | A tale of two galaxies - gas-rich and gas-poor galaxies in the J1051 group                      |
+| 23  | Toky Randriamampandry           | Rotation curves and Mass Models of Spatially Resolved Galaxies from LADUMA                      |
+| 24  | Marcin Glowacki                 | Digging deeper: How LADUMA can probe lower radio power AGN in HI absorption                     |
+| 27  | JC Viljoen                      | MeerChoirs: The case of HIPASS J1059-09                                                         |
+| 28  | Tasmiyah Rawoot                 | Making the deepest images of the circumgalactic medium                                          |
+| 30  | Arjun Chawla                    | The HI-content of Fornax - a comparison with TNG-50 Fornax-like clusters                        |
+| 31  | Karina Santana                  | The Pilot MeerKAT Post-Merger Survey: Resolved HI imaging of five gas-rich post-merger galaxies |
+| 33  | Shulan Yan                      | Redshifted Cool Gas in NGC 4214                                                                 |
+| 34  | Omri Scannell                   | The Strange HI Morphology of MHONGOOSE Galaxy UGCA 319                                          |
+| 35  | Vicente Horacio Salinas Froemel | Exploring the neutral gas of galaxies in the Antlia cluster with MeerKAT                        |
+| 39  | Bohan Yue                       | First measurement of SFR-dependent HI mass scaling relation for massive galaxies at z < 0.5     |
+| 40  | Ming Zhu                        | Cosmic HI Density and Evolution at z<0.4                                                        |
