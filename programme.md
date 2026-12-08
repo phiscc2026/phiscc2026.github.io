@@ -180,6 +180,10 @@ All talks in plenary sessions are 17-minute long plus 3 minutes for questions.
 #### Tutorial
 [Thursday afternoon](#breakout-sessions-ii), *led by:* Nathan Deg
 
+A tutorial document is available on
+<a href="https://docs.google.com/document/d/1Tyu29Md84dOUvmtH9EJfA99AkelQokg04ViAi2vpwvI/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
+  Google Docs</a>.
+
 | ---------- | ----------------------------------------------------------------------------------- |
 | Nathan Deg | Kinematics, structural parameters, and scaling relations: WALLABY, 3KIDNAS, and more |
 

@@ -11,10 +11,13 @@ The 16th workshop of the PHISCC was held at KIAA, Peking University, Beijing, Ch
 Most of the slides are available at
   <a href="https://drive.google.com/drive/folders/1ndcoJmGq997Qv1Z8U3RrBGtFHW7_FHtR?usp=sharing" target="_blank" rel="noopener noreferrer">
   Google Drive</a>.
+The kinematic modelling tutorial by Nathan Deg is also available on
+<a href="https://docs.google.com/document/d/1Tyu29Md84dOUvmtH9EJfA99AkelQokg04ViAi2vpwvI/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
+  Google Docs</a>.
 
 ![Group Photo](assets/PHISCC2026_group_photo_LLQ.jpg)
 
-The abstract submission and registration have been closed due to the limited capacity.
+<!-- The abstract submission and registration have been closed due to the limited capacity. -->
 As per the tradition of PHISCC meetings, there is no conference fee.
 
 ## Motivation
